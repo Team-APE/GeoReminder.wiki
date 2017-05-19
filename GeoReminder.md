@@ -1,9 +1,3 @@
-Welcome to the GeoReminder wiki!
-
-This is our architecture
-
-# GeoReminder
-
 ## Models
 
 ### User
